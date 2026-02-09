@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data
+*.csv
+*.xlsx
+*.xls
+*.mat
+
+# Virtual Environment
+venv/
+env/
+env2/
+pip-selfcheck.json
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Testing
+pytest_cache/
+.tox/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
